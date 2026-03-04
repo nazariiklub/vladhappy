@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css?family=Righteous');
+@import url('https://fonts.googleapis.com/css?family=Cutive+Mono');
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #456ddd;
+  perspective: 1000px;
+  color: #fff;
+  font-family: 'Cutive Mono', sans-serif;
+  text-align: center;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.card {
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 350px;
+  height: 470px;
+  transform-style: preserve-3d;
+  transition: 1s;
+}
+
+.page {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transform-origin: left;
+}
+
+.cover {
+  background: #dd9445;
+  z-index: 5;
+  transform: rotateY(-20deg);
+  transition: 1.4s;
+}
+
+.inside {
+  background: #27292a;
+  transform: rotateY(-8deg);
+}
+
+.card.open .cover {
+  transform: rotateY(-175deg);
+}
+
+button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  border: 3px solid #fff;
+  color: #fff;
+  font-size: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.hb {
+  margin-top: 150px;
+  font-family: 'Righteous', sans-serif;
+  font-size: 50px;
+  background: linear-gradient(90deg, #ff4b2b, #ff416c, #1e90ff, #00ff88);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.t-text {
+  position: absolute;
+  top: 30px;
+  width: 100%;
+}
+
+.b-text {
+  position: absolute;
+  bottom: 30px;
+  width: 100%;
+}
+
+.floating-photo {
+  position: fixed;
+  bottom: -150px;
+  pointer-events: none;
+  z-index: 1;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  animation-timing-function: linear;
+}
